@@ -1,0 +1,1 @@
+To design and implement a Python program that allows users to add student details (name and marks), store them in a CSV file, and generate performance reports including total marks, average, and grade.
